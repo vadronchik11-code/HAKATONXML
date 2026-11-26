@@ -1,0 +1,8 @@
+config.json
+*.xml
+*.report.json
+*.summary.txt
+*.db
+*.part
+__pycache__/
+*.pyc

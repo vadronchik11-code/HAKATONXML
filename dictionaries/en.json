@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "morphology": "simple",
+  "surname_suffix": "son",
+  "street_template": "{name} Street",
+  "fruits": [
+    "Apple", "Apricot", "Avocado", "Banana", "Blackberry", "Blueberry", "Cabbage", "Carrot",
+    "Celery", "Cherry", "Coconut", "Cranberry", "Cucumber", "Currant", "Date", "Eggplant",
+    "Fig", "Garlic", "Gooseberry", "Grape", "Grapefruit", "Guava", "Kiwi", "Leek", "Lemon",
+    "Lettuce", "Lime", "Lychee", "Mango", "Melon", "Mulberry", "Nectarine", "Olive", "Onion",
+    "Orange", "Papaya", "Parsley", "Parsnip", "Pea", "Peach", "Pear", "Pepper", "Persimmon",
+    "Pineapple", "Plum", "Pomegranate", "Potato", "Pumpkin", "Quince", "Radish", "Raspberry",
+    "Rhubarb", "Rowan", "Spinach", "Squash", "Strawberry", "Tangerine", "Tomato", "Turnip",
+    "Walnut", "Watermelon", "Zucchini"
+  ],
+  "fruit_adjective_overrides": {},
+  "male_names": [
+    "Adam", "Albert", "Alan", "Arthur", "Benjamin", "Bruce", "Carl", "Charles", "Daniel",
+    "David", "Dennis", "Edward", "Eric", "Frank", "George", "Gilbert", "Harold", "Henry",
+    "Hugh", "Jack", "James", "John", "Joseph", "Keith", "Leonard", "Louis", "Mark", "Martin",
+    "Neil", "Oliver", "Oscar", "Patrick", "Paul", "Peter", "Philip", "Ralph", "Richard",
+    "Robert", "Roger", "Samuel", "Simon", "Stephen", "Thomas", "Victor", "Walter", "William"
+  ],
+  "female_names": [
+    "Alice", "Amelia", "Anna", "Beatrice", "Carol", "Clara", "Diana", "Edith", "Eleanor",
+    "Emily", "Emma", "Grace", "Hannah", "Helen", "Irene", "Julia", "Laura", "Lucy", "Margaret",
+    "Mary", "Nora", "Olivia", "Rose", "Ruth", "Sarah", "Sophia", "Victoria"
+  ],
+  "translate": {
+    "ПС": "SS", "ТП": "TS", "КТП": "CTS", "КТПН": "CTS", "МТП": "MTS", "СТП": "PTS", "ЗТП": "ETS",
+    "РП": "DP", "РТП": "DTS", "ЦРП": "CDP", "ГПП": "MSS", "ЛЭП": "PL", "ВЛ": "OHL", "ВЛИ": "OHL",
+    "КЛ": "CL", "КВЛ": "OCL", "РУ": "SG", "ЗРУ": "ISG", "ОРУ": "OSG", "КРУ": "MSG", "КРУН": "OMSG",
+    "СШ": "BB", "РЭС": "DND", "ПО": "BR", "ТЭЦ": "CHP", "ГРЭС": "TPP", "ГЭС": "HPP", "АЭС": "NPP",
+    "Т": "T", "АТ": "AT", "ТСН": "AUX", "ТН": "VT", "ТТ": "CT", "В": "CB", "Р": "DS", "ЗН": "ES",
+    "кВ": "kV", "кв": "kV", "кВА": "kVA", "МВА": "MVA", "кВт": "kW", "МВт": "MW", "А": "A",
+    "ф": "f", "фидер": "feeder", "яч": "cell", "ячейка": "cell", "оп": "pole", "опора": "pole",
+    "отп": "tap", "отпайка": "tap", "ввод": "inlet", "секция": "section", "сек": "sec",
+    "ул": "st", "улица": "street", "д": "h", "кв": "apt", "г": "c", "пос": "vil", "с": "vil",
+    "ООО": "LLC", "АО": "JSC", "ПАО": "PJSC", "ОАО": "OJSC", "ЗАО": "CJSC", "ИП": "IE",
+    "МУП": "MUE", "ГУП": "SUE", "ТСЖ": "HOA", "СНТ": "GA",
+    "на": "to", "от": "from", "и": "and", "до": "to", "резерв": "reserve", "линия": "line",
+    "подстанция": "substation", "трансформатор": "transformer", "шина": "bus", "шины": "bus"
+  },
+  "synthetic_email_domain": "example.com"
+}

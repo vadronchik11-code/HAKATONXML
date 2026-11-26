@@ -1,0 +1,15 @@
+{
+  "seed": "ЗАМЕНИТЕ-НА-ДЛИННУЮ-СЛУЧАЙНУЮ-СТРОКУ",
+  "language": "ru",
+  "dictionary_dir": null,
+  "dictionary_overrides": {},
+  "coordinates": "shift",
+  "attachments": "anonymize",
+  "external_urls": "anonymize",
+  "safe_url_hosts": [],
+  "keep_words": [],
+  "keep_name_classes": null,
+  "inn_keep_region_digits": 0,
+  "scan_unknown_fields": true,
+  "comments": "anonymize"
+}
