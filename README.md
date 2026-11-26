@@ -130,5 +130,3 @@ python anonymize.py D:\tmp\test.xml D:\tmp\test_anon.xml --seed test --verify
 Подробности о решении — в [SOLUTION.md](SOLUTION.md), результаты проверок и
 замеров — в [VALIDATION.md](VALIDATION.md).
 
-> В репозиторий нельзя добавлять исходные и обезличенные модели, `config.json`
-> с seed и отчёты по реальным данным.
