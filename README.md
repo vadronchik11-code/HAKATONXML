@@ -39,7 +39,7 @@ Windows / Linux / macOS.
 процессов.
 
 > **Пошаговая инструкция по прогону на своём файле и чтению сводки «качество /
-> скорость / ресурсы» — в [GUIDE.md](GUIDE.md).**
+> скорость / ресурсы» – в [GUIDE.md](GUIDE.md).**
 
 ## Быстрый старт (Windows PowerShell)
 
@@ -52,11 +52,11 @@ notepad .\config.json          # задайте свой длинный случ
 python .\anonymize.py "D:\private\model.xml" "D:\private\model_anon.xml" --config .\config.json --verify
 ```
 
-Linux/macOS — то же самое с `python3`.
+Linux/macOS – то же самое с `python3`.
 
 В конце печатается сводка по критериям жюри (качество → скорость →
 ресурсоёмкость). Она же сохраняется в `model_anon.xml.summary.txt`, а
-подробности — в `model_anon.xml.report.json`.
+подробности – в `model_anon.xml.report.json`.
 
 ### Параметры командной строки
 
@@ -71,24 +71,24 @@ Linux/macOS — то же самое с `python3`.
 | `--force` | перезаписать существующий результат |
 | `--report FILE` | путь отчёта |
 
-Коды возврата: 0 — успех, 1 — ошибка обработки, 2 — ошибка параметров,
-3 — проверка `--verify` нашла нарушения.
+Коды возврата: 0 – успех, 1 – ошибка обработки, 2 – ошибка параметров,
+3 – проверка `--verify` нашла нарушения.
 
 ## Конфигурация (`config.json`)
 
 | Ключ | По умолчанию | Описание |
 |---|---|---|
-| `seed` | — | секретный ключ всех замен; без него результат не воспроизвести и не обратить |
+| `seed` | – | секретный ключ всех замен; без него результат не воспроизвести и не обратить |
 | `language` | `ru` | язык синтетических значений: файл `dictionaries/<язык>.json` |
 | `dictionary_dir` | `null` | каталог со своими словарями |
 | `dictionary_overrides` | `{}` | точечная замена списков словаря (`fruits`, `male_names`, …) |
-| `coordinates` | `shift` | `shift` — секретный сдвиг, `zero` — обнулить, `keep` — оставить |
-| `attachments` | `anonymize` | `anonymize` — обезличить текст вложений, `placeholder` — заменить заглушкой |
+| `coordinates` | `shift` | `shift` – секретный сдвиг, `zero` – обнулить, `keep` – оставить |
+| `attachments` | `anonymize` | `anonymize` – обезличить текст вложений, `placeholder` – заменить заглушкой |
 | `external_urls` | `anonymize` | внешние ссылки: `anonymize` или `keep` |
 | `safe_url_hosts` | `[]` | хосты, ссылки на которые не меняются (схемы CIM, w3.org уже в списке) |
 | `keep_words` | `[]` | слова, которые нельзя заменять |
 | `keep_name_classes` | из словаря | классы-справочники, имена которых не меняются (`BaseVoltage`, `NameType`, …) |
-| `inn_keep_region_digits` | `2` | сохранить код региона в ИНН (0 — менять все цифры) |
+| `inn_keep_region_digits` | `2` | сохранить код региона в ИНН (0 – менять все цифры) |
 | `scan_unknown_fields` | `true` | искать ПДн в полях с неизвестными именами |
 | `comments` | `anonymize` | XML-комментарии: `anonymize`, `remove`, `keep` |
 
@@ -127,8 +127,6 @@ python tools\make_test_model.py D:\tmp\test.xml --tp 60000     # ~400 МБ
 python anonymize.py D:\tmp\test.xml D:\tmp\test_anon.xml --seed test --verify
 ```
 
-Подробности о решении — в [SOLUTION.md](SOLUTION.md), результаты проверок и
-замеров — в [VALIDATION.md](VALIDATION.md).
+Подробности о решении – в [SOLUTION.md](SOLUTION.md), результаты проверок и
+замеров – в [VALIDATION.md](VALIDATION.md).
 
-> В репозиторий нельзя добавлять исходные и обезличенные модели, `config.json`
-> с seed и отчёты по реальным данным.
